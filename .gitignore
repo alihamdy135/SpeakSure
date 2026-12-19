@@ -1,0 +1,41 @@
+# Secrets and machine-local settings
+.env
+.env.*
+!.env.example
+**/device.env
+.speaksure-private/
+.aws/
+.codex/
+.agents/
+env.md
+
+# Local datasets and learner data (never publish raw inputs)
+/arabic_nli_26lang_raw_combined-dataset/
+/the second dataset/
+/results/
+/SpeakSure_Delivery/
+*.csv
+*.xlsx
+*.xls
+
+# Local reports, archives, and generated artifacts
+*.pdf
+*.docx
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend build artifacts and local Vercel state
+node_modules/
+.next/
+.vercel/
+coverage/
+dist/
+build/
+
+# Trained checkpoint files and recordings
+/application/python-backend/model/
+*.wav
+outbox/

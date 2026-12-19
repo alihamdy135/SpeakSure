@@ -1,0 +1,59 @@
+{
+  "format": "speaksure-tree-v1",
+  "model_type": "saultc_completeness",
+  "scope": "Controlled comparison of Arabic reference completeness.",
+  "feature_names": [
+    "reference_word_coverage",
+    "candidate_word_precision",
+    "answer_to_reference_length"
+  ],
+  "nodes": [
+    {
+      "feature": 2,
+      "threshold": 0.9186431169509888,
+      "left": 1,
+      "right": 4
+    },
+    {
+      "feature": 1,
+      "threshold": 0.5611111000180244,
+      "left": 2,
+      "right": 3
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "label": "incorrect"
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "label": "partially_correct"
+    },
+    {
+      "feature": 1,
+      "threshold": 0.9897959232330322,
+      "left": 5,
+      "right": 6
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "label": "incorrect"
+    },
+    {
+      "feature": -2,
+      "threshold": -2.0,
+      "left": -1,
+      "right": -1,
+      "label": "correct"
+    }
+  ],
+  "original_sklearn_version": "1.9.1"
+}

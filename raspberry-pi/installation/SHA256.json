@@ -1,0 +1,20 @@
+{
+  "START_HERE.txt": "b6ad78a3e937e2eb6cb09196c9652a203979769159c2009ee05c8e55e5f9b6c4",
+  "07_Connection_and_Setup/run_device.py": "2adc34f675c1eb0f73727e426b9c626e7e333ed6f817b9175971d7e41fdaa3ea",
+  "07_Connection_and_Setup/install_pi.sh": "c6a3183a72ba44887a45daba46e73487394e59d2b68ebc94c1e3ef4f5278c1a4",
+  "07_Connection_and_Setup/device_worker.py": "433aaa96992deeaab753204d7739128780798e3521d730e655c4442ed5ea309d",
+  "07_Connection_and_Setup/.gitignore": "5b05e95ddc25a6e6a2b9b8d5f779b1bc062c5ad79bea518ddde653d338307fdc",
+  "07_Connection_and_Setup/README.md": "5a7d5cc07acb179cfed52f240b31ac9d838b64875ecd45b2cfabf57d928f1cc3",
+  "07_Connection_and_Setup/serve_both.py": "516f94b236b0fcf12a128f7c5b5d06da42b7178f2f0860f47102f2b5787d1720",
+  "07_Connection_and_Setup/device.env.example": "eeebe14ff9361454285b482f59c8fb1a5cfed7bfa3c1462b94c6e67fd3ac4aae",
+  "07_Connection_and_Setup/install_startup.sh": "d9dff62cd8de5913d2c708bcb147a4dd88fad22b854c87dbec6ab0e0403180db",
+  "03_Raspberry_Pi_Models/predict.py": "44c03d79c4593c5d474d6f58a6f8083a66807c0b64c6268cb7b4a3ec0c3933fd",
+  "03_Raspberry_Pi_Models/.env.example": "ffd60a53fa70b0594f295c6433181d903578480945270894c7b93f9c1f344d17",
+  "03_Raspberry_Pi_Models/README.md": "a80885389c20e94baf980a7670b1af60fe0ce3393fa3b34a522c18bd460e9ba2",
+  "03_Raspberry_Pi_Models/serve.py": "360b90acf9e8c10eab8264878ed22c267f427c88b0255ec0970dfda7b9b0849c",
+  "03_Raspberry_Pi_Models/02_SauLTC/model.json": "77e71d6adf2b6075b98e70503266ccac74c340dcd23021ba01f2a042eb952e1f",
+  "03_Raspberry_Pi_Models/02_SauLTC/example_input.json": "5a673c4e4dd787a10db2bff108b128c96686d99c82e6fd313b522dfddb5bb1ad",
+  "03_Raspberry_Pi_Models/01_Arabic_NLI/model.json": "ce9f19946220d1cec638632fe517e9b5eaa534abb177502a4174b4dd1457c3e3",
+  "03_Raspberry_Pi_Models/01_Arabic_NLI/example_input.json": "78e8d70247c061dffe7b540348a2fcc57583a8b7416bf8fc7e6db719ac6ab1c6",
+  "05_Website/device/submit_attempt.py": "e16c717c8c098ef97d782108c156ffeabde93592ebee432ecd0f43d5c4f9213e"
+}

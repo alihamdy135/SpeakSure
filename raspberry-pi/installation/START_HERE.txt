@@ -1,0 +1,11 @@
+SPEAKSURE PI INSTALLATION
+
+1. Flash Raspberry Pi OS Lite (32-bit), enable SSH and connect to a Wi-Fi network with internet access.
+2. Copy this SpeakSure_Pi_Install folder to the Pi home directory.
+3. On the Pi run: cd ~/SpeakSure_Pi_Install/07_Connection_and_Setup
+4. Run: bash install_pi.sh
+5. Copy device.env.example to device.env and set the website URL, device token, microphone and speaker. Keep device.env private.
+6. Check the Waveshare LCD driver and audio devices, then run: bash install_startup.sh
+7. Check status with: sudo systemctl status speaksure-device
+
+The physical momentary button connects physical pin 11 (BCM GPIO 17) to physical pin 6 (GND). The Pi button starts/stops recording after the website queues a prompt.
